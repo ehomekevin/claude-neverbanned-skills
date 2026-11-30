@@ -4,7 +4,7 @@
 
 <br />
 
-**简体中文** · [English](README.en.md) · [NeverBanned 官网](https://neverbanned.app) · [防封工程指南](https://neverbanned.app/guides)
+**简体中文** · [English](README.en.md) · [NeverBanned 官网](https://neverbanned.app) · [防封工程指南](https://neverbanned.app/guides) · [X (@Egg_2rich)](https://x.com/Egg_2rich)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-171e1a.svg)](LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%E2%89%A518-246842.svg)](https://nodejs.org/)
